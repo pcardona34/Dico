@@ -15,7 +15,7 @@ provided by the University of Chicago: DVLF.
 The Answer window is an X embeded Surf browser. It is displayed within   
 the GNUstep application thanks to a Helper:  `dico_socket`.
 
-# Dependencies
+## Dependencies
 
 **Dico** depends on:
 - A complete GNUstep System:  
@@ -23,7 +23,7 @@ see [Agnostep Desktop](https://github.com/pcardona34/agnostep-desktop).
 - Renaissance framework.
 - Surf browser provided by [Suckless dot Org](https://suckless.org/Surf).
 
-# Install
+## Install
 
 You must have superuser privileges to type your password
 when asked.
@@ -42,7 +42,7 @@ openapp Dico
 
 Or run it from the `Applications` folder.
 
-# Using the Service
+## Using the Service
 
 - Select a word;
 - From the menu, do: `Services/Open with Dico`.

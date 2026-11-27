@@ -1,0 +1,30 @@
+{
+    ApplicationDescription = "A French Dictionary Lookup";
+    ApplicationName = Dico;
+    ApplicationRelease = "0.3";
+	 NSIcon = "Dico.tiff";
+    Authors = (
+	"Patrick CARDONA"
+    );
+    CFBundleIdentifier = "org.agnostep.Dico";
+    Copyright = "Copyright (C) 2026 - An Agnostep Application";
+    CopyrightDescription = "Released under the MIT License";
+    FullVersionID = "0.3.0";
+    NSExecutable = Dico;
+    NSPrincipalClass = NSApplication;
+    NSRole = Application;
+	 NSServices = (
+    {
+      NSPortName = Dico;
+      NSMessage = searchSelectedWordWithDico;
+      NSSendTypes = (
+		NSStringPboardType
+      );
+      NSMenuItem = {
+		default = "Search Selected Word with Dico";
+		English = "Search Selected Word with Dico";
+		French = "Chercher le mot sélectionné avec Dico";
+      };
+     }
+  );
+}

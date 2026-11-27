@@ -1,0 +1,7 @@
+/* TRANSLATORS: Make sure to quote all translated strings if
+   they contain spaces or non-ASCII characters.  */
+
+Quit = Quitter;
+Info = Informations;
+"Info Panel..." = "À propos...";
+

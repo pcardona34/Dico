@@ -1,0 +1,5 @@
+/* Localized Info Panel strings */
+
+ApplicationDescription = "Alive French Language Dictionary Lookup";
+Copyright = "Copyright (C) 2026 - An Agnostep Desktop Tool";
+CopyrightDescription = "Released under the MIT License. The Dictionary is provided online by the University of Chicago.";

@@ -1,0 +1,5 @@
+/* Localized Info Panel strings */
+
+ApplicationDescription = "Recherche dans le Dictionnaire Vivant de la Langue Française";
+Copyright = "Copyright (C) 2026 - Un outil du projet Agnostep";
+CopyrightDescription = "Distribué sous la License MIT. Le dictionnaire est fourni en ligne par l'Université de Chicago.";

@@ -1,0 +1,25 @@
+<gsmarkup>
+  
+  <objects>
+    <window title="Searching" id="searchWindow" delegate="#myDelegate">
+    
+      <view  width="380">
+      <vbox>
+        <box title="Searching">
+          <hbox>
+            <label>Word:</label> <textField id="motif" delegate="#NSOwner" width="250" />
+            <button title="Search" image="Search.tiff" action="searchMotif:" />
+          </hbox>
+        </box>
+      </vbox>
+      </view>
+    
+  </window>
+  </objects>
+  
+  <connectors>
+   <outlet source="#NSOwner" target="#searchWindow" key="searchWindow"/>
+   <outlet source="#NSOwner" target="#motif" key="motif"/>
+  </connectors>
+  
+</gsmarkup>

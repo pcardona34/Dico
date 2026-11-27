@@ -89,4 +89,16 @@
   [self searchMotif: nil];
 }
 
+- (void)applicationWillTerminate: (NSNotification *) notification
+{
+	// Code to execute before the app quits to prevent a X/Gtk error
+    NSLog(@"Application is about to terminate.");
+    NSTask *ending = [[NSTask alloc] init];
+       [ending setLaunchPath:@"/usr/bin/pkill"];
+       [ending setArguments:[NSArray arrayWithObjects:
+                                      @"dico_socket", nil]];
+	    [ending launch];
+	    NSLog(@"Ending: dico_socket was terminated.");
+}
+
 @end
